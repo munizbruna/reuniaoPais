@@ -1,0 +1,27 @@
+/* Diretivas do Tailwind CSS (se estiver usando) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Animações copiadas do Canvas */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(0.8); opacity: 0; }
+  10% { opacity: 1; transform: translateY(-10vh) scale(1); }
+  80% { opacity: 0.8; }
+  100% { transform: translateY(-80vh) scale(1.3); opacity: 0; }
+}
+
+.animate-float-up {
+  animation-name: floatUp;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+}
